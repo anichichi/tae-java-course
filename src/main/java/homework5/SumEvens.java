@@ -14,8 +14,8 @@ public class SumEvens {
     }
 
     public static void main(String[] args) {
-        System.out.println(sumEvens(1, 10));   // → 30
-        System.out.println(sumEvens(1, 29));   // შენი ასაკამდე
+        System.out.println(sumEvens(1, 10));
+        System.out.println(sumEvens(1, 29));
     }
 
 
