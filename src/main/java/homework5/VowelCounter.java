@@ -20,8 +20,8 @@ public class VowelCounter {
     }
 
     public static void main(String[] args) {
-        System.out.println(countVowels("Hello World"));  // → 3
-        System.out.println(countVowels("Ani Chichinadze")); // შენი სახელი
+        System.out.println(countVowels("Hello World"));
+        System.out.println(countVowels("Ani Chichinadze"));
     }
 
   }
