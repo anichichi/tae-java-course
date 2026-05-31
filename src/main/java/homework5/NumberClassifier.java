@@ -19,9 +19,9 @@ public class NumberClassifier {
     }
 
     public static void main(String[] args) {
-        System.out.println(classify(-5));    // → Negative
-        System.out.println(classify(3.14));  // → Positive · Decimal
-        System.out.println(classify(7.0));   // → Positive · Whole double
-        System.out.println(classify(0));     // → Zero
+        System.out.println(classify(-5));
+        System.out.println(classify(3.14));
+        System.out.println(classify(7.0));
+        System.out.println(classify(0));
     }
 }
