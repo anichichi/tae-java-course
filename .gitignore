@@ -36,13 +36,12 @@ idea/
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
-<<<<<<< HEAD
+
 output/
 *.csv
 *.pdf
 *.xlsx
-=======
->>>>>>> tae/main
+
 
 ### VS Code ###
 .vscode/
@@ -50,8 +49,7 @@ output/
 ### Mac OS ###
 .DS_Store
 
-<<<<<<< HEAD
-.idea/
-=======
 
->>>>>>> tae/main
+.idea/
+
+
