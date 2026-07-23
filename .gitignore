@@ -12,7 +12,11 @@ target/
 *.iws
 *.iml
 *.ipr
+<<<<<<< HEAD
+
+=======
 idea/
+>>>>>>> tae/main
 
 ### Eclipse ###
 .apt_generated
@@ -33,10 +37,19 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
+output/
+*.csv
+*.pdf
+*.xlsx
+
+
 ### VS Code ###
 .vscode/
 
 ### Mac OS ###
 .DS_Store
+
+
+.idea/
 
 
